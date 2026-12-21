@@ -101,6 +101,7 @@ footer p{color:#c3c5ce;margin-top:8px}
   html{scroll-padding-top:104px}
 }
 @media(max-width:560px){
+  .trio{height:auto;padding-bottom:36px}
   .libros{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
   .pronto{grid-template-columns:72px minmax(0,1fr)}
   .pronto img{width:72px;border-radius:17px}
