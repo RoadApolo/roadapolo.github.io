@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Técnicas de sudoku: del número único al X-Wing · RoadApolo</title>
+<meta name="description" content="Las técnicas de sudoku ordenadas por dificultad y el X-Wing explicado en español con un ejemplo dibujado.">
+<link rel="canonical" href="https://roadapolo.github.io/guias/tecnicas-sudoku-x-wing.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://roadapolo.github.io/guias/tecnicas-sudoku-x-wing.html">
+<meta property="og:title" content="Técnicas de sudoku: del número único al X-Wing">
+<meta property="og:description" content="Las técnicas de sudoku ordenadas por dificultad y el X-Wing explicado en español con un ejemplo dibujado.">
+<meta property="og:image" content="https://roadapolo.github.io/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Técnicas de sudoku: del número único al X-Wing","description":"Las técnicas de sudoku ordenadas por dificultad y el X-Wing explicado en español con un ejemplo dibujado.","inLanguage":"es","datePublished":"2026-12-22","mainEntityOfPage":"https://roadapolo.github.io/guias/tecnicas-sudoku-x-wing.html","author":{"@type":"Person","@id":"https://roadapolo.github.io/#yo","name":"Miguel Ángel Cervantes Alonso","url":"https://roadapolo.github.io/"}}</script>
+</head>
+<body>
+<header>
+  <a class="marca" href="/">RoadApolo</a>
+  <nav aria-label="Secciones"><a href="/#apps">Apps</a><a href="/#libros">Libros</a><a href="/#guias">Guías</a><a href="/#contacto">Contacto</a></nav>
+</header>
+<main>
+<div class="banda titular lila"><h1>Técnicas de sudoku: del número único al X-Wing</h1></div>
+<article class="banda guia">
+<p class="entrada">Un sudoku bien hecho nunca obliga a adivinar. Si te atascas, casi siempre falta una técnica. Estas son las que uso para graduar los niveles de mi juego, de la más fácil a la más difícil.</p>
+<h2>Las técnicas, por nivel</h2>
+<table><thead><tr><th>Nivel</th><th>Técnica</th><th>Qué buscas</th></tr></thead><tbody><tr><td>Fácil</td><td>Candidato único</td><td>Una casilla donde solo cabe un número</td></tr><tr><td>Fácil</td><td>Único oculto</td><td>Un número que solo cabe en una casilla de su fila, columna o caja</td></tr><tr><td>Medio</td><td>Candidatos alineados</td><td>En una caja, un número que solo puede ir en una misma fila o columna</td></tr><tr><td>Medio</td><td>Par desnudo</td><td>Dos casillas con los mismos dos candidatos</td></tr><tr><td>Difícil</td><td>Par oculto y tríos</td><td>Dos o tres números encerrados en dos o tres casillas</td></tr><tr><td>Experto</td><td>X-Wing, XY-Wing y Swordfish</td><td>Patrones que cruzan varias filas y columnas</td></tr></tbody></table>
+<h2>El X-Wing, con un ejemplo</h2><p>Busca un número que, en <strong>dos filas distintas</strong>, solo pueda ir en <strong>las mismas dos columnas</strong>. En el dibujo es el 4: en las filas 2 y 7 solo cabe en las columnas 3 y 8.</p>
+<div class="tablero" role="img" aria-label="Tablero con el 4 como candidato en las columnas 3 y 8 de las filas 2 y 7, y tachado en otras tres casillas de esas columnas"><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class="si">4</i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="si">4</i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="no">4</i><i class=""></i><i class=""></i><i class=""></i><i class="no">4</i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class="si">4</i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="si">4</i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class="col"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="no">4</i><i class=""></i></div>
+<p>Solo hay dos posibilidades. Si el 4 de la fila 2 va en la columna 3, el de la fila 7 va en la 8. Si va en la columna 8, el otro va en la 3. En los dos casos, las columnas 3 y 8 ya tienen su 4 en esas filas. Por eso puedes borrar el 4 de <strong>todas las demás casillas</strong> de esas columnas: las tachadas.</p>
+<p>Funciona igual al revés: dos columnas en las que el número solo cabe en las mismas dos filas. Entonces borras en las filas.</p>
+<h2>Cómo encontrarlo sin volverte loco</h2><ol><li>Apunta los candidatos de todas las casillas. Sin notas no se ve.</li><li>Elige un solo número y sigue solo ese.</li><li>Marca las filas en las que aparece exactamente dos veces.</li><li>Mira si dos de esas filas coinciden en columnas.</li><li>Repite por columnas y pasa al siguiente número.</li></ol>
+<h2>Qué hacer si te atascas</h2><p>Vuelve a lo fácil antes de buscar patrones raros. Repasa los únicos ocultos caja por caja y comprueba que las notas están al día: una nota sin borrar esconde el siguiente paso.</p>
+</article>
+<aside class="banda oferta"><h2>Sudoku Pop</h2><p>Cuatro niveles graduados con estas mismas técnicas, notas a lápiz, pistas y un reto diario. Funciona sin conexión. Es gratis, con anuncios.</p><div class="acciones"><a class="boton" href="https://apps.apple.com/es/app/id6837232234">Ver Sudoku Pop en el App Store</a></div></aside>
+<nav class="banda mas" aria-label="Otras guías"><h2>Más guías</h2><ul><li><a href="/guias/escanear-pieza-3d-iphone.html">Cómo escanear una pieza con el iPhone para imprimirla en 3D</a></li><li><a href="/guias/cocinar-con-lo-que-tienes-en-la-nevera.html">Qué cocinar con lo que tienes en la nevera</a></li><li><a href="/guias/ia-local-para-empresas.html">IA local para empresas: qué es y cuándo compensa</a></li></ul></nav>
+</main>
+<footer class="banda">
+  <div><strong>Miguel Ángel Cervantes Alonso</strong><p>Esta web no usa cookies ni analítica y no carga nada de otras empresas.</p></div>
+  <div><strong>La web</strong><a href="/">Inicio</a><a href="/#soporte">Soporte</a></div>
+  <div><strong>En otros sitios</strong><a href="https://apps.apple.com/es/developer/id6804127598">App Store</a><a href="https://www.youtube.com/@ComoUnCeo">YouTube</a></div>
+</footer>
+</body>
+</html>

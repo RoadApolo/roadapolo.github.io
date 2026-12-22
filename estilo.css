@@ -82,6 +82,30 @@ footer a{display:block;padding:7px 0}
 footer strong{display:block;margin-bottom:6px}
 footer p{color:#c3c5ce;margin-top:8px}
 
+.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.titular h1{font-size:clamp(36px,5vw,64px);max-width:17ch}
+.titular.banda{padding-block:clamp(44px,6vw,84px)}
+.guia>*{max-width:760px}
+.guia p,.guia li{font-size:18px}
+.guia .entrada{font-size:21px;line-height:1.5}
+.guia h2{font-size:clamp(26px,3vw,34px);margin:48px 0 14px}
+.guia p+p{margin-top:16px}
+.guia li{margin-block:10px}
+.guia ol,.guia ul{padding-left:1.3em;margin:0}
+.guia table{width:100%;border-collapse:collapse;margin:20px 0 24px;font-size:17px;line-height:1.4}
+.guia th,.guia td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--linea)}
+.guia thead th{border-bottom:3px solid var(--tinta)}
+.tablero{display:grid;grid-template-columns:repeat(9,1fr);width:min(100%,414px);border:3px solid var(--tinta);margin:24px 0}
+.tablero i{aspect-ratio:1;display:grid;place-items:center;font:700 20px Figtree,sans-serif;border-right:1px solid #b9bac4;border-bottom:1px solid #b9bac4}
+.tablero i:nth-child(3n):not(:nth-child(9n)){border-right:2px solid var(--tinta)}
+.tablero i:nth-child(n+19):nth-child(-n+27),.tablero i:nth-child(n+46):nth-child(-n+54){border-bottom:2px solid var(--tinta)}
+.tablero .col{background:#f0ecff}
+.tablero .si{background:#5b35d5;color:#fff}
+.tablero .no{background:#f0ecff;color:#b3261e;text-decoration:line-through}
+.mas ul{list-style:none;padding:0;margin:20px 0 0}
+.mas li{border-top:1px solid var(--linea)}
+.mas a{display:block;padding:15px 0;font-weight:600}
+
 @media(max-width:900px){
   .portada,.app,.cab,.preguntas,footer.banda{grid-template-columns:minmax(0,1fr)}
   .portada{gap:0}
@@ -94,7 +118,8 @@ footer p{color:#c3c5ce;margin-top:8px}
   .trio .movil:nth-child(3){margin-top:84px}
   .azul .par{order:0}
   .libros{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .ia{grid-template-columns:minmax(0,1fr)}
+  .ia,.ia.dos{grid-template-columns:minmax(0,1fr)}
+  .guia table{font-size:15px}
   header{flex-wrap:wrap}
   header nav{width:100%;justify-content:space-between;gap:12px}
   header nav a{padding:8px 0;font-size:clamp(14px,4vw,17px)}
